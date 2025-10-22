@@ -1,7 +1,7 @@
 /* Copyright (c) 2020 MTHS All rights reserved
  *
  * Created by: Tiago Baker
- * Created on: Oct 2025
+ * Created on: Sep 2025
  * This program turns LED on and off
 */
 
